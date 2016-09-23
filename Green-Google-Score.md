@@ -2,7 +2,7 @@
 
 What it is and How to achieve it?
 
-Everyone might be puzzled by the word – Green Google Score. What exactly it means. Well, here we are going to know about what exactly the Green Google Score concept. The term is coined by or introduced by the PagSpeedOptimizer, after getting influenced by the Google’s PagesSpeed Insights and ThinkWithGoolge, and it deals with the optimization of your web presence or in other words your websites.
+Everyone might be puzzled by the word – [Green Google Score](https://pagespeedoptimizer.com). What exactly it means. Well, here we are going to know about what exactly the Green Google Score concept. The term is coined by or introduced by the [PageSpeedOptimizer](https://pagespeedoptimizer.com), after getting influenced by the Google’s PagesSpeed Insights and ThinkWithGoolge, and it deals with the optimization of your web presence or in other words your websites.
 What is Green Google Score?
 
 Well, it simply means having 85+ score on the Google’s PageSpeed Insights tool. The Google developers had planned and presented a tool that offers information about the vulnerabilities of the website. Depending upon those vulnerabilities, the tool provides a performance score with the information that will help to improve it.
